@@ -2,6 +2,10 @@
 
 A responsive, single-page loan EMI calculator built with Next.js, React, TypeScript, and modern CSS. It offers three views of the same calculator: a classic card layout, an interactive slider and amortization view, and a compact preset-driven widget.
 
+## Live Demo
+
+- **Live URL:** [RupeeWise EMI Calculator](https://credit-samadhaan-emi-calculator.netlify.app/)
+
 ## Run locally
 
 ```bash
